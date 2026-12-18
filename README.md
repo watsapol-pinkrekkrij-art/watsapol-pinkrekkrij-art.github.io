@@ -14,4 +14,4 @@
 ### 3. [ X'Mas & NY 2027 Card ] - Steganography
 - ใช้รูปถ่ายรวมทำการ์ดอวยพรที่ซ่อนข้อมูลส่วนตัวด้วย Steganography
 
-ลิงก์ส่งงาน -> [Policy](https://watsapol-pinkrekkrij-art.github.io/Steg)
+ลิงก์ส่งงาน -> [Steg](https://watsapol-pinkrekkrij-art.github.io/Steg)
