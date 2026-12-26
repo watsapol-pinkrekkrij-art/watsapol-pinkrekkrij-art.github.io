@@ -21,3 +21,8 @@
 
 ลิงก์ส่งงาน -> [Integrity Checking](https://watsapol-pinkrekkrij-art.github.io/Integrity-Checking)
 
+### 5. Security Controls
+
+- 5.1 CCTV ลิงก์ส่งงาน -> [CCTV](https://watsapol-pinkrekkrij-art.github.io/CCTV)
+
+- 5.2 Antivirus ลิงก์ส่งงาน -> [Antivirus](https://watsapol-pinkrekkrij-art.github.io/Antivirus)
